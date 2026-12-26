@@ -41,8 +41,8 @@ This project focuses on performing Exploratory Data Analysis (EDA) on the Sample
 
 ## Business Recommendations
 
-1. **Cap Discounts at 20%:** Restrict discounts of 30% and above, especially in the Central region and Furniture category, where aggressive discounting consistently reduce margins.
-2. **Audit Loss-Making Products & Sub-Categories:** Review pricing, supplier costs, and shipping expenses for **Tables**, **Bookcases**, and high-loss prodcuts (e.g., *Cubify CubeX* 3D printers).
+1. **Cap Discounts at 20%:** Restrict discounts of 30% and above, especially in the Central region and Furniture category, where aggressive discounting consistently reduces margins.
+2. **Audit Loss-Making Products & Sub-Categories:** Review pricing, supplier costs, and shipping expenses for **Tables**, **Bookcases**, and high-loss products (e.g., *Cubify CubeX* 3D printers).
 3. **Prioritize High-Margin Growth:** Expand marketing toward the **Home Office** segment and **West** region, and stock up ahead of the **September–December** peak demand window.
 4. **Focus on the West region and review Central:** The West region brings in the highest sales and profit, so it is a good place to keep growing. Meanwhile, the Central region has the highest average discount (24%) and lowest profit margin, so its pricing needs a closer look.
 
